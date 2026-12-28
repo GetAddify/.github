@@ -1,5 +1,11 @@
 # .github
 
+<!-- badges:start -->
+
+[![area](https://img.shields.io/badge/area-documentation-6e7781?style=flat-square)](https://github.com/orgs/GetAddify/repositories?q=topic%3Adocumentation)
+![AI](https://img.shields.io/badge/AI-none-lightgrey?style=flat-square)
+<!-- badges:end -->
+
 The members-only organization profile of GetAddify.
 
 GitHub gives this repository one role: it shows [profile/README.md](profile/README.md) on the organization page to members of the organization only. Edit that file to change the members-only profile. This `README.md` at the root is not part of the profile.
