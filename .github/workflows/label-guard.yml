@@ -1,0 +1,13 @@
+name: Label guard
+
+on:
+  label:
+    types: [created, edited]
+
+permissions: {}
+
+jobs:
+  guard:
+    uses: GetAddify/github-actions/.github/workflows/label-guard.yml@v1
+    secrets:
+      app-private-key: ${{ secrets.LABEL_GUARD_APP_PRIVATE_KEY }}
